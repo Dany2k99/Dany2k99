@@ -1,16 +1,37 @@
-## Hi there 👋
+# Daniel Guerrero - Portfolio
 
-<!--
-**Dany2k99/Dany2k99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Portafolio personal de Daniel Guerrero, TSU en Mecatrónica, Técnico en Manufactura CNC y Desarrollador.
 
-Here are some ideas to get you started:
+## Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **TSU en Mecatrónica** — Universidad Tecnológica de Nogales (2024–2026)
+- **Técnico en Manufactura CNC** — FSD Nogales (2026)
+- **Idiomas**: Español (nativo) e Inglés (B2)
+
+## Stack Tecnológico
+
+C#, Python, SQL, HTML, CSS, CNC/CAD, Mecatrónica
+
+## Contacto
+
+- **GitHub**: [Dany2K99](https://github.com/Dany2K99)
+- **LinkedIn**: [Daniel Guerrero](https://www.linkedin.com/in/daniel-alexander-guerrero-solano-99513638b/)
+- **Email**: daniel.guerrero04.dg@gmail.com
+
+## Desarrollado con
+
+- React + Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+
+## 🚀 Cómo ejecutar localmente
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+Diseñado y construido con precisión.
